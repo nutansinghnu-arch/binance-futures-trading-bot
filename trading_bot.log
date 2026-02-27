@@ -1,0 +1,8 @@
+MARKET ORDER
+
+python main.py --symbol BTCUSDT --side BUY --order_type MARKET --quantity 0.001
+
+
+LIMIT ORDER
+
+python main.py --symbol BTCUSDT --side SELL --order_type LIMIT --quantity 0.001 --price 50000
